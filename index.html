@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ECE510 Placement 2 — Birth to 2 Years (15-Day Portfolio)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg:#f6f8fb; --card:#ffffff; --muted:#667085; --accent:#0ea5a4; --accent-2:#7c3aed;
+      --glass:rgba(255,255,255,0.6); --shadow:0 6px 18px rgba(12,18,26,0.08);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;
+      background:linear-gradient(180deg,#f6fbff 0%,var(--bg) 100%);
+      color:#0f1724;margin:0}
+    a{color:var(--accent-2);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:1100px;margin:36px auto;padding:28px}
+    header{display:flex;gap:18px;align-items:center}
+    .brand{display:flex;flex-direction:column}
+    .brand h1{margin:0;font-size:20px;letter-spacing:-0.2px}
+    .brand p{margin:2px 0 0;color:var(--muted);font-size:13px}
+    .topbar{display:flex;gap:12px;margin-top:14px;align-items:center}
+    .chip{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;
+      padding:8px 12px;border-radius:999px;font-weight:600;font-size:13px}
+    .meta{margin-left:auto;display:flex;gap:10px;align-items:center}
+    .btn{background:var(--card);border:1px solid rgba(15,23,36,0.06);padding:10px 14px;border-radius:10px;
+      cursor:pointer;box-shadow:var(--shadow)}
+    .btn:active{transform:translateY(1px)}
+    main{margin-top:22px;display:grid;grid-template-columns:1fr 360px;gap:22px}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:var(--shadow)}
+    .hero{padding:26px;display:flex;gap:20px;align-items:center}
+    .hero-left{flex:1}
+    .hero h2{margin:0 0 6px;font-size:18px}
+    .hero p{margin:0;color:var(--muted)}
+    nav.toc{position:sticky;top:26px;height:calc(100vh - 70px);overflow:auto;padding:12px}
+    nav.toc h3{font-size:14px;margin:0 0 8px}
+    .toc-list{list-style:none;padding:0;margin:0}
+    .toc-list li{margin:8px 0}
+    .toc-list a{color:#0f1724;text-decoration:none;font-weight:600}
+    .section{margin-bottom:18px}
+    .section h3{margin:0 0 8px;font-size:16px}
+    .row{display:flex;gap:16px}
+    .col{flex:1}
+    .muted{color:var(--muted);font-size:13px}
+    table{width:100%;border-collapse:collapse;margin-top:8px}
+    th,td{padding:10px;border-bottom:1px dashed #eef2f7;text-align:left;font-size:14px}
+    th{color:var(--muted);font-weight:600}
+    .timeline{display:grid;gap:12px}
+    .timeline .item{display:flex;gap:12px;align-items:flex-start}
+    .avatar{width:44px;height:44px;border-radius:999px;background:linear-gradient(135deg,var(--accent),var(--accent-2));
+      display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    .obs{background:linear-gradient(180deg,#fff,#fbfdff);padding:12px;border-radius:10px;
+      border:1px solid rgba(12,18,26,0.04)}
+    .small{font-size:13px;color:var(--muted)}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+    /* Creative Map Styling */
+    .map {
+      height:220px;border-radius:12px;position:relative;
+      background:radial-gradient(circle at 30% 40%, rgba(124,58,237,0.1), rgba(14,165,164,0.05)),
+                 url('https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Childrens_play_area_top_view_icon.svg/512px-Childrens_play_area_top_view_icon.svg.png') center/contain no-repeat;
+      display:flex;align-items:center;justify-content:center;
+      font-weight:700;color:var(--muted);overflow:hidden;
+    }
+    .map::after {
+      content:"Creative Environment Map: Zones of Learning, Care & Connection";
+      position:absolute;bottom:10px;left:0;right:0;text-align:center;
+      font-size:12px;color:var(--accent-2);opacity:0.8;
+    }
+    .bubble {
+      position:absolute;border-radius:50%;opacity:0.3;
+      animation:float 6s ease-in-out infinite alternate;
+    }
+    @keyframes float {
+      0% {transform:translateY(0);}
+      100% {transform:translateY(-10px);}
+    }
+    .bubble.zone1{width:60px;height:60px;background:var(--accent);top:40px;left:40px}
+    .bubble.zone2{width:80px;height:80px;background:var(--accent-2);top:100px;right:60px}
+    .bubble.zone3{width:50px;height:50px;background:#f59e0b;bottom:30px;left:120px}
+    @media (max-width:980px){main{grid-template-columns:1fr}nav.toc{position:static;height:auto;margin-top:10px}}
+    @media print{body{background:white}.wrap{box-shadow:none;margin:0;padding:0}nav.toc, .meta{display:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>ECE510 Placement 2 — Birth to 2 Years</h1>
+        <p>15-Day Supervised • Placement Portfolio</p>
+      </div>
+      <div class="topbar" style="margin-left:auto">
+        <div class="chip">Week 1–3 • 15 Days</div>
+        <div class="meta">
+          <button class="btn" onclick="prepareJsonDownload()">Export JSON</button>
+          <button class="btn" onclick="window.print()">Print / Save PDF</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card hero">
+          <div class="hero-left">
+            <h2>Placement Overview &amp; Learning Focus</h2>
+            <p class="muted">
+              This portfolio documents a 15-day supervised placement in a birth-to-two early childhood setting.
+              It includes observations, reflective journals, room maps, communication maps, planned experiences,
+              and explicit mapping to EYLF 2.0 and NQS standards.
+            </p>
+            <div style="margin-top:12px;display:flex;gap:10px">
+              <div class="small">Student: <strong>[Your Name]</strong></div>
+              <div class="small">Mentor: <strong>[Mentor Name]</strong></div>
+              <div class="small">Centre: <strong>[Centre Name]</strong></div>
+            </div>
+          </div>
+          <div style="width:220px;text-align:right">
+            <div class="small">Submission Date</div>
+            <div style="font-weight:700;margin-top:6px">[Insert date]</div>
+          </div>
+        </div>
+
+        <!-- Week 1 -->
+        <div class="card section" id="week1">
+          <h3>Week 1 — Responsive Relationships, Language &amp; Creativity</h3>
+          <div class="row" style="margin-top:12px">
+            <div class="col">
+              <p class="muted">
+                Focus: Settling into the environment, observing rhythms, forming rapport,
+                and linking observations to developmental and attachment theory.
+              </p>
+              <div class="grid-2" style="margin-top:12px">
+                <div class="obs">
+                  <strong>Meeting with Mentor</strong>
+                  <p class="small">Reviewed philosophy, routines, and observation permissions for focus children.</p>
+                </div>
+                <div class="obs">
+                  <strong>Caregiving Routines Observed</strong>
+                  <ul class="small">
+                    <li>Nappy changes — attuned, communicative language used.</li>
+                    <li>Bottle feeds — paced, responsive waiting for cues.</li>
+                    <li>Nap transitions — calm handovers, transitional objects present.</li>
+                  </ul>
+                </div>
+              </div>
+              <h4 style="margin-top:12px">Focus Children — Snapshot</h4>
+              <table aria-label="Focus children summary">
+                <thead><tr><th>Name</th><th>Age</th><th>Key Interests</th></tr></thead>
+                <tbody>
+                  <tr><td>Kisha Bondsonde</td><td>18 months</td><td>Ball play, music, storytelling</td></tr>
+                  <tr><td>Jay Vyas</td><td>12 months</td><td>Quiet observation, kitchen toys, peers</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="col">
+              <div class="map">
+                <div class="bubble zone1"></div>
+                <div class="bubble zone2"></div>
+                <div class="bubble zone3"></div>
+                Room & Communication Flow Map
+              </div>
+              <p class="small" style="margin-top:8px">
+                Zones: sensory near windows, caregiving near sink, reading nook as “communication circle.”
+              </p>
+              <div class="obs" style="margin-top:10px">
+                <strong>Reflection (Week 1)</strong>
+                <p class="small">
+                  Routines are relational learning spaces. Infants express needs through gaze and rhythm.
+                  Creativity emerges naturally through exploration and repetition.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Week 2 -->
+        <div class="card section" id="week2">
+          <h3>Week 2 — Communication, Inclusion &amp; Emergent Expression</h3>
+          <p class="muted">Focus: Explore verbal & non-verbal communication, sensory learning, and inclusive practices.</p>
+          <div class="grid-2" style="margin-top:12px">
+            <div>
+              <strong>Sensory Experiences Implemented</strong>
+              <ol class="small">
+                <li><strong>Water Play</strong> — floating balls encouraged turn-taking.</li>
+                <li><strong>Textured Mats</strong> — tactile engagement and gross motor movement.</li>
+              </ol>
+              <strong style="margin-top:8px;display:block">Communication Map — Jay Vyas</strong>
+              <p class="small">
+                Primary cues: eye gaze, gentle vocalisation, touch proximity.
+                Movement pattern shows shift from sensory mat to group music zone.
+              </p>
+            </div>
+            <div>
+              <strong>Inclusion Audit</strong>
+              <ul class="small">
+                <li>Existing: multilingual books, diverse instruments.</li>
+                <li>Suggested: Indian lullabies, family photo wall, dual-language labels.</li>
+              </ul>
+              <strong style="margin-top:8px;display:block">Reflection (Week 2)</strong>
+              <p class="small">
+                Cultural inclusion deepens belonging. Language and gesture adaptation reflect empathy
+                and respect for diverse communication styles.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Week 3 -->
+        <div class="card section" id="week3">
+          <h3>Week 3 — Planning, Leadership & Theorised Practice</h3>
+          <p class="muted">
+            Focus: Lead intentional experiences, document learning against EYLF outcomes,
+            and reflect on professional growth.
+          </p>
+          <div class="timeline" style="margin-top:10px">
+            <div class="item"><div class="avatar">1</div><div><strong>Collaborative Planning</strong><p class="small">Reviewed documentation to align with EYLF outcomes and NQS priorities.</p></div></div>
+            <div class="item"><div class="avatar">2</div><div><strong>Intentional Experiences</strong><p class="small">Led Rhythm & Movement and Mini Builders with clear learning outcomes.</p></div></div>
+            <div class="item"><div class="avatar">3</div><div><strong>Reflective Practice</strong><p class="small">Integrated scaffolding, observation, and cultural awareness.</p></div></div>
+          </div>
+          <div style="margin-top:12px" class="obs">
+            <strong>Final Reflection</strong>
+            <p class="small">
+              The placement strengthened my identity as a reflective practitioner.
+              I plan to deepen culturally responsive practices and theory-based planning.
+            </p>
+          </div>
+        </div>
+
+        <!-- EYLF + NQS -->
+        <div class="card section" id="eylf">
+          <h3>EYLF 2.0 & NQS Mapping</h3>
+          <table aria-label="EYLF and NQS mapping">
+            <thead><tr><th>Learning Focus</th><th>EYLF Outcome</th><th>NQS Quality Area</th></tr></thead>
+            <tbody>
+              <tr><td>Responsive caregiving</td><td>Outcome 3 (Wellbeing)</td><td>QA 5: Relationships</td></tr>
+              <tr><td>Communication & early literacy</td><td>Outcome 5 (Communicators)</td><td>QA 1: Program & Practice</td></tr>
+              <tr><td>Cultural inclusion</td><td>Outcome 2 (Connectedness)</td><td>QA 6: Partnerships</td></tr>
+            </tbody>
+          </table>
+          <p class="small" style="margin-top:12px">
+            Reference Frameworks:<br>
+            <a href="https://www.education.gov.au/early-years-learning-framework" target="_blank" rel="noopener noreferrer">
+              Early Years Learning Framework (EYLF) 2.0 – Department of Education
+            </a><br>
+            <a href="https://www.acecqa.gov.au/nqf/national-quality-standard" target="_blank" rel="noopener noreferrer">
+              National Quality Standard (NQS) – ACECQA
+            </a>
+          </p>
+        </div>
+
+        <!-- References -->
+        <div class="card section" id="references">
+          <h3>References (APA Style)</h3>
+          <ul class="small">
+            <li>Australian Government Department of Education. (2022). <a href="https://www.education.gov.au/early-years-learning-framework" target="_blank" rel="noopener noreferrer">Belonging, Being & Becoming: EYLF Version 2.0</a>.</li>
+            <li>ACECQA. (2020). <a href="https://www.acecqa.gov.au/nqf/national-quality-standard" target="_blank" rel="noopener noreferrer">National Quality Standard</a>.</li>
+            <li>Vygotsky, L. S. (1978). *Mind in Society.* Harvard University Press.</li>
+            <li>Bowlby, J. (1988). *Secure Base: Parent–Child Attachment and Human Development.* Basic Books.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Aside -->
+      <aside class="toc card" aria-label="Table of contents">
+        <nav>
+          <h3>Portfolio Navigation</h3>
+          <ul class="toc-list">
+            <li><a href="#week1">Week 1 — Key Evidence</a></li>
+            <li><a href="#week2">Week 2 — Communication</a></li>
+            <li><a href="#week3">Week 3 — Planning & Leadership</a></li>
+            <li><a href="#eylf">EYLF 2.0 & NQS</a></li>
+            <li><a href="#references">References</a></li>
+          </ul>
+          <div style="margin-top:12px">
+            <button class="btn" onclick="toggleAll('expand')">Expand All</button>
+            <button class="btn" onclick="toggleAll('collapse')">Collapse All</button>
+          </div>
+        </nav>
+      </aside>
+    </main>
+
+    <footer>
+      <div class="small">
+        Professional placement portfolio — replace placeholders before submission. Maintain confidentiality.
+      </div>
+    </footer>
+    <a id="downloadJson" download="ECE510_portfolio.json" style="display:none"></a>
+  </div>
+
+  <script>
+    const portfolioData = {
+      meta:{student:'[Your Name]', mentor:'[Mentor Name]', centre:'[Centre Name]', submitted:'[Insert date]'},
+      weeks:{
+        week1:{focus:'Responsive relationships, language, creativity'},
+        week2:{focus:'Communication, inclusion'},
+        week3:{focus:'Planning & leadership'}
+      },
+      children:[
+        {name:'Kisha Bondsonde', age:18, interests:['Ball play','Music','Storytelling']},
+        {name:'Jay Vyas', age:12, interests:['Quiet observation','Kitchen play','Peers']}
+      ]
+    };
+    function toggleAll(mode){
+      document.querySelectorAll('.obs').forEach(el=>el.style.display = mode==='collapse' ? 'none' : 'block');
+    }
+    function prepareJsonDownload(){
+      const blob=new Blob([JSON.stringify(portfolioData,null,2)],{type:'application/json'});
+      const a=document.getElementById('downloadJson');
+      a.href=URL.createObjectURL(blob);a.click();
+    }
+    toggleAll('collapse');
+  </script>
+</body>
+</html>
